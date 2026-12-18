@@ -1,0 +1,44 @@
+<div></div>
+<style>
+  *{
+    margin:0;
+    padding:0;
+    box-sizing:0;
+  }
+  body{
+    height:100vh;
+    background:#D62828;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+  }
+  div {
+    width: 70px;
+    height: 170px;
+    background: #FDF0D5;
+    position:relative;
+    border-radius:50px 50px 50px 50px;
+  }
+  div::after{
+    content:"";
+    width:150px;
+    height:50px;
+    position:absolute;
+    border-radius:50px 50px 50px 50px;
+    background:#FDF0D5;
+    top:60px;
+    left:-40px;
+  }
+  div::before{
+    content:"";
+    width:10px;
+    height:10px;
+    position:absolute;
+    background:#D62828;
+    top:50px;
+    left:0;
+    box-shadow:60px 0 #D62828,
+      0 60px #D62828,
+      60px 60px #D62828;
+  }
+</style>
